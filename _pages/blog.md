@@ -7,8 +7,6 @@ nav: true
 nav_order: 4
 ---
 
-A collection of selected articles and essays.
+![Students and volunteers at my summer teaching program in Jamaica](/assets/img/jamaica-teaching.webp)
 
 ### [Reflections on My Summer Teaching in Jamaica](https://medium.com/@sarikakutty/reflections-on-my-summer-teaching-in-jamaica-af3790e95db8)
-
-**Published on Medium** — Reflections on a summer spent teaching in Jamaica.
