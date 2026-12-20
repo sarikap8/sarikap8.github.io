@@ -7,7 +7,7 @@ subtitle: PhD Student, <a href='https://www.cs.columbia.edu/'>Columbia Universit
 profile:
   align: right
   image: sarika_linkedin.png
-  image_circular: false
+  image_circular: true
   more_info: >
     <p>From San Diego, CA</p>
     <p>sarikapasumarthy@berkeley.edu</p>
@@ -18,24 +18,24 @@ selected_papers: true
 social: true
 ---
 
-I am a **PhD student in Computer Science at Columbia University** (August 2026), joining the [Spoken Language Processing Group](http://www.cs.columbia.edu/speech/lab.cgi) advised by [Professor Julia Hirschberg](http://www.cs.columbia.edu/~julia/). My research focuses on clinical natural language processing and computational approaches to healthcare.
+I am a **PhD student in Computer Science at Columbia University** in the [Spoken Language Processing Group](http://www.cs.columbia.edu/speech/lab.cgi) advised by [Professor Julia Hirschberg](http://www.cs.columbia.edu/~julia/). My research focuses on clinical natural language processing and computational approaches to healthcare.
 
-I graduated from **UC Berkeley** with a B.A. in Computer Science from the College of Computing, Data Science & Society and a B.S. in Business Administration from the Haas School of Business (May 2026).
+I graduated from **UC Berkeley** with a B.A. in Computer Science from the College of Computing, Data Science & Society and a B.S. in Business Administration from the Haas School of Business in May of 2026. Go Bears Forever!!
 
 ## Research Interests
 
 My research lies at the intersection of **computational linguistics**, **clinical NLP**, and **health informatics**:
 
-- Speech and language technologies for healthcare
+- Speech and language technologies for healthcare and mental health
 - Neurocognitive disorder detection from naturalistic speech
-- Large-scale electronic health record (EHR) analysis
-- Human-centered and trustworthy clinical AI
+- Large-scale electronic health record analysis
+- Mutual understanding in clinical conversations, interpreted speech, and assistive clinical communication technologies
 
 ## Research
 
-At Berkeley, I worked with [Prof. Irene Chen](https://irenechen.net/) and [Prof. Yulin Hswen](https://profiles.ucsf.edu/yulin.hswen) at **Computational Precision Health** (UC Berkeley & UCSF), investigating sex differences in multimorbidity burden and racial/ethnic heterogeneity in menopause onset. I also contributed to the [Menopause AI Initiative](https://menopause-ai.org), where I built and maintain the initiative's website.
+At Berkeley, I worked with [Prof. Irene Chen](https://irenechen.net/) and [Prof. Yulin Hswen](https://profiles.ucsf.edu/yulin.hswen) at **Computational Precision Health** (UC Berkeley & UCSF), investigating sex differences in multimorbidity burden and heterogeneity in menopause onset. I also contributed to the [Menopause AI Initiative](https://menopause-ai.org), where I built and maintain the initiative's website.
 
-I collaborated with [Prof. Gopala Anumanchipalli](https://people.eecs.berkeley.edu/~gopala/) at the **Berkeley Speech Group** on speech and language technologies for healthcare.
+I collaborated with [Prof. Gopala Anumanchipalli](https://people.eecs.berkeley.edu/~gopala/) at the **Berkeley Speech Group** on speech and language technologies for language disorders.
 
 ## Coursework
 
@@ -47,4 +47,8 @@ I collaborated with [Prof. Gopala Anumanchipalli](https://people.eecs.berkeley.e
 
 ## Beyond Research
 
-Outside the lab, I play **intramural soccer**, maintain a running list of Bay Area matcha spots (always looking for recommendations), and love getting lost in a good book. Originally from **San Diego** — always happy to chat about the best burrito spots.
+Outside the lab, I am passionate about equitable access to healthcare and education and believe in using engineering thoughtfully for social good. At Berkeley Haas, I was privileged to contribute to several consulting projects focused on community impact: writing and pitching philanthropic grant proposals for the Homeless Youth Alliance of San Francisco, developing a data-driven tutoring expansion plan for SEWA International's Bay Area chapter, mentoring novice developers as they created dashboards for NEXT for Autism, and helping create dashboards of incarceration data visualizations for Recidiviz to help challenge systemic injustice in the criminal legal system.
+
+I served on several Berkeley executive boards that expanded outreach for women in computing and gave first-generation, low-income students greater exposure to STEM opportunities.
+
+I also enjoy reading, playing intramural and recreational soccer, running, and discovering new food and dessert spots! I am training for my second half marathon in April 2027 :P
