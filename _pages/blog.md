@@ -7,13 +7,8 @@ nav: true
 nav_order: 4
 ---
 
-A collection of selected articles and essays. More writing will be added soon.
+A collection of selected articles and essays.
 
-<!--
-To add an article, copy this template and replace the placeholder text and URL:
+### [Reflections on My Summer Teaching in Jamaica](https://medium.com/@sarikakutty/reflections-on-my-summer-teaching-in-jamaica-af3790e95db8)
 
-### [Article title](https://medium.com/@your-username/article-slug)
-**Published on Medium** — Brief description of the article.
-
----
--->
+**Published on Medium** — Reflections on a summer spent teaching in Jamaica.
